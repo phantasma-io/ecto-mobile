@@ -1,0 +1,31 @@
+/* For information on how to create your own theme, please see:
+http://ionicframework.com/docs/theming/ */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+
+:root {
+    --ion-background-color: #ffffff;
+    --ion-text-color: #000000;
+}
+
+:root.dark-theme {
+    --ion-background-color: #121212;
+    --ion-text-color: #ffffff;
+}
+
+:root {
+    --ion-font-family: 'Lato';
+
+    --font-family-base: 'Source Sans Pro';
+    --font-family-md-base: 'Source Sans Pro';
+    --font-family-ios-base: 'Source Sans Pro';
+    --font-family-wp-base: 'Source Sans Pro';
+    --font-size-base: 14px;
+
+    --ion-safe-area-top: 32px;
+}
+
+ion-range {
+    --bar-height: 12px; /* Adjust the height of the range bar */
+    --knob-size: 32px; /* Adjust the size of the knob */
+}

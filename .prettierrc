@@ -1,0 +1,14 @@
+{
+    "tabWidth": 4,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "printWidth": 140,
+    "bracketSpacing": true,
+    "arrowParens": "avoid",
+    "plugins": ["@prettier/plugin-pug"],
+    "pugAttributeSeparator": "none",
+    "pugSingleQuote": false,
+    "pugFramework": "vue"
+}
