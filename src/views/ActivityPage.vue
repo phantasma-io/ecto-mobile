@@ -68,7 +68,7 @@ import {
 } from '@ionic/vue';
 import { isFungible, isNFT, useGlobalStore } from '@/composables/GlobalStore';
 import { arrowDownOutline, eyeOutline } from 'ionicons/icons';
-import { getInfusionEventData, getMarketEventData, getString, getTokenEventData } from '../phan-js/vm/EventData';
+import { getInfusionEventData, getMarketEventData, getString, getTokenEventData } from 'phantasma-sdk-ts';
 import { formatAddress, formatSymbol } from '@/utils/utils';
 import SvgIcon from '@jamescoyle/vue-icon';
 import { mdiIcons } from '@/utils/icons';
